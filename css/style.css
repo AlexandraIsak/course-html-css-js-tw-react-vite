@@ -1,0 +1,127 @@
+:root {
+  --neutral-0: #fff;
+  --neutral-100: #f6f5f1;
+  --neutral-300: #d0dcd9;
+  --neutral-600: #395852;
+  --neutral-900: #163a34;
+}
+
+/* #region Скидання стилів браузера */
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  font-weight: 400;
+}
+
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* #endregion */
+
+.nunito-sans {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+}
+
+.nunito > {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.container {
+  /* max-width: 343px; */
+  max-width: 363px;
+  /* border: 3px solid #b80e0e; */
+  margin-inline: auto;
+  padding-inline: 10px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--neutral-100);
+  color: var(--neutral-600);
+}
+p {
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--neutral-600);
+}
+a.btn {
+  /* display: flex;
+flex-direction: row;
+align-items: center; */
+  padding-inline: 10px;
+  box-sizing: border-box;
+  display: inline-block;
+  align-content: center;
+  max-width: 100%;
+  min-width: 167px;
+  height: 60px;
+  text-align: center;
+
+  background: var(--neutral-900);
+  color: var(--neutral-0);
+  border-radius: 10px;
+
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 140%;
+
+  letter-spacing: -0.5px;
+}
+header{
+  padding-block-start: 16px;
+  padding-block-end: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main {
+  .hero {
+    margin-block-end: 64px;
+    border-block-start: 1px solid var(--neutral-300);
+    padding-block-start: 48px;
+    div {
+      margin-block-end: 40px;
+    }
+    h1 {
+      font-weight: 800;
+      font-size: 52px;
+      line-height: 110%;
+      letter-spacing: -2px;
+      color: var(--neutral-900);
+      margin-block-end: 16px;
+    }
+    p {
+      margin-block-end: 32px;
+    }
+    & > img {
+      width: 343px;
+      height: 200px;
+
+      background: #ffffff;
+      box-shadow: 0px 0px 0px 3.45px #ffffff;
+      border-radius: 3.45px;
+    }
+  }
+}
