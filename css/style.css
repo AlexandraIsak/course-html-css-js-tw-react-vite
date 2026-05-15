@@ -13,7 +13,11 @@ body,
 h1,
 h2,
 h3,
-p {
+h4,
+h5,
+h6,
+p,
+hr {
   margin: 0;
   font-weight: 400;
 }
@@ -48,7 +52,7 @@ button {
     "YTLC" 500;
 }
 
-.nunito> {
+.nunito > {
   font-family: "Nunito", sans-serif;
   font-optical-sizing: auto;
   font-weight: 600;
@@ -68,6 +72,10 @@ body {
   background-color: var(--neutral-100);
   color: var(--neutral-600);
 }
+hr {
+  border-color: var(--neutral-300);
+  border-style: solid;
+}
 
 p {
   font-size: 20px;
@@ -75,7 +83,28 @@ p {
   letter-spacing: -0.4px;
   color: var(--neutral-600);
 }
+h2.nunito {
+  margin-block-end: 32px;
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 120%;
+  letter-spacing: -2px;
+  color: var(--neutral-900);
+}
 
+h3.nunito {
+  margin-block-end: 12px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 130%;
+  letter-spacing: -1px;
+  color: var(--neutral-900);
+}
+p {
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+}
 a.btn {
   /* display: flex;
 flex-direction: row;
@@ -100,10 +129,8 @@ align-items: center; */
   letter-spacing: -0.5px;
   transition: all 0.3s ease;
 
-
   &:hover {
     background-color: var(--neutral-600);
-
   }
 
   &:focus {
@@ -133,7 +160,7 @@ header {
       scale: 1.05;
       rotate: -5deg;
     }
-      &:focus {
+    &:focus {
       border: 3px solid #fff;
       outline: 2px solid var(--neutral-900);
     }
@@ -145,11 +172,10 @@ header {
   }
 }
 
-
-main {
+.home-page main {
   .hero {
     margin-block-end: 64px;
-    border-block-start: 1px solid var(--neutral-300);
+    /* border-block-start: 1px solid var(--neutral-300); */
     padding-block-start: 48px;
 
     div {
@@ -181,7 +207,7 @@ main {
       margin-block-end: 32px;
     }
 
-    &>img {
+    & > img {
       width: 343px;
       height: 200px;
 
@@ -194,14 +220,14 @@ main {
   .features {
     margin-block-end: 64px;
 
-    h2 {
+    /* h2 {
       margin-block-end: 32px;
       font-weight: 800;
       font-size: 40px;
       line-height: 120%;
       letter-spacing: -2px;
       color: var(--neutral-900);
-    }
+    } */
 
     ul {
       display: flex;
@@ -274,14 +300,13 @@ main {
       margin-block-end: 32px;
     }
 
-    h2 {
-      /* margin-block-end: 32px; */
+    /* h2 {
       font-weight: 800;
       font-size: 40px;
       line-height: 120%;
       letter-spacing: -2px;
       color: var(--neutral-900);
-    }
+    } */
 
     p {
       font-size: 20px;
@@ -294,35 +319,137 @@ main {
       border-radius: 10px;
     }
   }
+}
+.ready {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
 
-  .ready {
+  min-height: 353px;
+  background: #e9ede8;
+  border-radius: 16px;
+  padding-block: 48px;
+
+  h2 {
+    text-align: center;
+    /* font-weight: 800;
+    font-size: 40px;
+    line-height: 120%;
+    letter-spacing: -2px;
+    color: var(--neutral-900);
+    margin-block-end: 12px; */
+  }
+
+  p {
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    letter-spacing: -0.4px;
+    color: var(--neutral-600);
+  }
+}
+.about-page main {
+  section {
+    padding-block: 48px;
+  }
+  .hero {
+    padding-block-end: 64px;
+    /* border-block-start: 1px solid var(--neutral-300); */
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
-    gap: 32px;
+    align-items: start;
+    gap: 40px 64px;
+    hgroup {
+      margin-block-end: 24px;
+    }
+    h1 {
+      margin-block-end: 26px;
 
-    min-height: 353px;
-    background: #e9ede8;
-    border-radius: 16px;
-    padding-block: 48px;
+      text-align: center;
+      align-content: center;
+      width: fit-content;
+      padding-inline: 6px;
+      height: 32px;
 
-    h2 {
+      background: var(--orange-500);
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 140%;
+      letter-spacing: -0.5px;
+      color: var(--neutral-900);
+    }
+    h1 + p {
       font-weight: 800;
       font-size: 40px;
       line-height: 120%;
-      text-align: center;
       letter-spacing: -2px;
       color: var(--neutral-900);
+    }
+    div p:not(:last-child) {
+      margin-block-end: 16px;
+    }
+    img {
+      border-radius: 11px;
+    }
+  }
+  .list {
+    ul {
+      display: flex;
+      flex-direction: column;
+      row-gap: 24px;
+    }
+    li {
+      padding-inline-start: 52px;
+      position: relative;
+      &:before {
+        content: "";
+        width: 32px;
+        height: 32px;
+        position: absolute;
+        background-image: url(../assets/images/icon-bullet-point.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        left: 0;
+        top: 0;
+      }
+    }
+  }
+  .beyond {
+    div{
+      margin-block-end: 32px;
+    }
+    p {
       margin-block-end: 12px;
     }
-
-    p {
-      font-size: 20px;
-      line-height: 150%;
-      text-align: center;
-      letter-spacing: -0.4px;
-      color: var(--neutral-600);
+    ul {
+      display: flex;
+      flex-direction: column;
+      row-gap: 12px;
+      li {
+        padding-inline-start: 30px;
+        font-size: 20px;
+        line-height: 150%;
+        letter-spacing: -0.4px;
+        position: relative;
+        &:before {
+          content: "";
+          width: 8px;
+          height: 8px;
+          background-color: var(--neutral-600);
+          position: absolute;
+         border-radius:50%;
+          left: 0;
+          top: 0;
+          transform: translate(150%, 150%);
+        }
+      }
+    }
+    img{
+      border-radius: 11px;
     }
   }
 }
@@ -358,7 +485,6 @@ footer {
         /* border: 2px solid transparent; */
         outline: 2px solid var(--neutral-900);
         border-radius: 8px;
-
       }
     }
 
@@ -369,7 +495,7 @@ footer {
       &:hover {
         opacity: 0.7;
         scale: 1.05;
-        rotate: -5deg
+        rotate: -5deg;
       }
     }
 
